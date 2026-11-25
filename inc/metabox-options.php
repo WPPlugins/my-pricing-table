@@ -32,11 +32,11 @@ CSF::createSection( $prefix, array(
     'type'      => 'image_select',
     'title'     => 'Choose Pricing Table Style',
     'options'   => array(
-      'demo-1' => plugins_url( '../../public/img/demo-1.png' , __FILE__ ),
-      'demo-2' => plugins_url( '../../public/img/demo-2.png' , __FILE__ ),
-      'demo-3' => plugins_url( '../../public/img/demo-3.png' , __FILE__ ),
-      'demo-4' => plugins_url( '../../public/img/demo-4.png' , __FILE__ ),
-      'demo-5' => plugins_url( '../../public/img/demo-5.png' , __FILE__ ),
+      'demo-1' => plugins_url( '../public/img/demo-1.png' , __FILE__ ),
+      'demo-2' => plugins_url( '../public/img/demo-2.png' , __FILE__ ),
+      'demo-3' => plugins_url( '../public/img/demo-3.png' , __FILE__ ),
+      'demo-4' => plugins_url( '../public/img/demo-4.png' , __FILE__ ),
+      'demo-5' => plugins_url( '../public/img/demo-5.png' , __FILE__ ),
     ),
     'default'   => array( 'demo-1')
   ),
@@ -60,7 +60,7 @@ CSF::createSection( $prefix, array(
         ),
         array(
           'id'      => 'plan_price',
-          'type'    => 'number',
+          'type'    => 'text',
           'title'   => esc_html__('Plan Price', 'bpricing'),
           'desc'    => esc_html__('Set Your Plan Price', 'bpricing'),
           'default' => 22,
