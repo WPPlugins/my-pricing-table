@@ -3,14 +3,14 @@ Contributors: bplugins,shihabshamim
 Tags: pricing table, comparison table, table, pricing, block
 Requires at least: 6.5
 Tested up to: 7.1
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 Requires PHP: 7.1
 Donate link: https://www.buymeacoffee.com/abuhayat
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 
-A lightweight plugin that helps you create and embed beautiful, responsive pricing tables in minutes.
+A lightweight WordPress plugin to create beautiful, customizable, and fully responsive pricing tables in minutes.
 
 == Description ==
 
@@ -61,7 +61,32 @@ Liked this plugin? Hate it? Want a new feature? Just let us know: [Send your fee
 3. Use the **Pricing Table** Gutenberg block in the editor, or use the generated shortcode `[bp-table id="..."]` anywhere on your site.
 4. To embed via PHP in your theme template, use: `<?php echo do_shortcode('[bp-table id="YOUR_ID"]'); ?>`
 
+== Frequently Asked Questions ==
+
+= Is My Pricing Table free? =
+
+Yes, My Pricing Table is a free plugin.
+
+= How do I display a pricing table on a page? =
+
+Create a table under **Pricing Table → Add New Pricing Table**, copy the generated shortcode, and paste it into any page, post, or widget.
+
+= Can I change the currency symbol? =
+
+Yes, you can set a custom currency symbol for your prices.
+
+= Can I customize the button text and link? =
+
+Yes, each table supports a custom call-to-action text and link.
+
+= Can I use my own colors? =
+
+Yes. You can use your preferred colors and pick a color scheme to match your website.
+
 == Changelog ==
+
+= 2.0.1 =
+* Added a Black Friday deal page with live sale prices.
 
 = 2.0.0 =
 * Major release: Introduced Gutenberg Block with live visual editor.
